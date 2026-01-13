@@ -12,6 +12,7 @@
         <option value="$PROJECT_DIR$/hand-iam-saas/pom.xml" />
         <option value="$PROJECT_DIR$/hand-gateway/pom.xml" />
         <option value="$PROJECT_DIR$/hand-admin/pom.xml" />
+        <option value="$PROJECT_DIR$/hand-demo-service/pom.xml" />
       </list>
     </option>
   </component>

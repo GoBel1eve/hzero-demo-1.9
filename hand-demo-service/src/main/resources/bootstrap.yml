@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: hand-demo-service
+  cloud:
+    config:
+      enabled: true
+      uri: ${SPRING_CLOUD_CONFIG_URI:http://localhost:8010}
+      retry:
+        maxAttempts: 6
+        multiplier: 1.1
+        maxInterval: 2000
+      failFast: true
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+
+eureka:
+  instance:
+    preferIpAddress: ${EUREKA_INSTANCE_PREFER_IP_ADDRESS:true}
+    leaseRenewalIntervalInSeconds: 10
+    leaseExpirationDurationInSeconds: 30
+    metadata-map:
+      VERSION: 1.9.0.RELEASE
+  client:
+    serviceUrl:
+      defaultZone:  ${EUREKA_DEFAULT_ZONE:http://localhost:8000/eureka}
+    registryFetchIntervalSeconds: 10
+    disable-delta:  true

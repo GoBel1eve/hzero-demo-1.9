@@ -8,6 +8,7 @@
         <artifactId>demo-parent</artifactId>
         <version>0.0.1</version>
     </parent>
+
     <groupId>org.hzero</groupId>
     <artifactId>hand-register-snapshot</artifactId>
     <version>1.9.0.RELEASE</version>

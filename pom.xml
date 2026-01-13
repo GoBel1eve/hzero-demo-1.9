@@ -12,8 +12,14 @@
     <artifactId>demo-parent</artifactId>
     <version>0.0.1</version>
     <name>demo-parent</name>
+    <modules>
+        <module>hand-demo-service</module>
+    </modules>
     <packaging>pom</packaging>
+
+
     <dependencies>
+
 
         <!-- 依赖组件列表 -->
 

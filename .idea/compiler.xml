@@ -13,6 +13,7 @@
         <module name="hand-gateway-snapshot" />
         <module name="hand-iam-saas-snapshot" />
         <module name="hand-oauth-snapshot" />
+        <module name="hand-demo-service" />
       </profile>
     </annotationProcessing>
   </component>
@@ -20,6 +21,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="demo-parent" options="-parameters" />
       <module name="hand-admin-saas-snapshot" options="-parameters" />
+      <module name="hand-demo-service" options="-parameters" />
       <module name="hand-gateway-snapshot" options="-parameters" />
       <module name="hand-iam-saas-snapshot" options="-parameters" />
       <module name="hand-oauth-snapshot" options="-parameters" />
