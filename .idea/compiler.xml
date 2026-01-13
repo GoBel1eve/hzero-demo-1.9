@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="hand-swagger-snapshot" />
+        <module name="hand-platform-saas-snapshot" />
+        <module name="hand-register-snapshot" />
+        <module name="hand-admin-saas-snapshot" />
+        <module name="hand-gateway-snapshot" />
+        <module name="hand-iam-saas-snapshot" />
+        <module name="hand-oauth-snapshot" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="demo-parent" options="-parameters" />
+      <module name="hand-admin-saas-snapshot" options="-parameters" />
+      <module name="hand-gateway-snapshot" options="-parameters" />
+      <module name="hand-iam-saas-snapshot" options="-parameters" />
+      <module name="hand-oauth-snapshot" options="-parameters" />
+      <module name="hand-platform-saas-snapshot" options="-parameters" />
+      <module name="hand-register-snapshot" options="-parameters" />
+      <module name="hand-swagger-snapshot" options="-parameters" />
+    </option>
+  </component>
+</project>
